@@ -18,7 +18,9 @@
 
 [//]: # (IMAGE: Video Feed — скриншот вибору режиму Threshold у випадаючому списку під відеопотоком)
 
-![Вибір режиму Threshold]([images/color-thresholding/video-feed.png](https://player.vimeo.com/video/872693008))
+![Вибір режиму Threshold](https://player.vimeo.com/video/872693008)
+
+https://player.vimeo.com/video/872693008
 
 ## Інструменти колірної фільтрації (Thresholding Wands)
 
